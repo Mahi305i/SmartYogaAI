@@ -1,0 +1,17 @@
+Selected model: RandomForest
+Test accuracy: 0.9758
+Test macro F1: 0.9726
+
+                            precision    recall  f1-score   support
+
+                     Chair       0.96      0.96      0.96        26
+                     Cobra       0.93      0.93      0.93        14
+              Downward_Dog       1.00      1.00      1.00        21
+Extended_Revolved_Triangle       0.96      0.96      0.96        23
+                      Tree       1.00      1.00      1.00        28
+                 Warrior_I       1.00      0.96      0.98        24
+                Warrior_II       0.97      1.00      0.98        29
+
+                  accuracy                           0.98       165
+                 macro avg       0.97      0.97      0.97       165
+              weighted avg       0.98      0.98      0.98       165
